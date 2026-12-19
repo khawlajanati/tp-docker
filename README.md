@@ -12,7 +12,7 @@ Ce TP porte sur le déploiement d'une application WordPress avec MySQL, la perso
 | Niveau 2 — Engineer | [README du niveau 2](niveau2/README.md) · [Dockerfile](niveau2/Dockerfile) |
 | Niveau 3 — Architect | [README du niveau 3](niveau3/README.md) · [Docker Compose](niveau3/docker-compose.yml) · [Variables d'exemple](niveau3/.env.example) |
 
-**[Consulter le compte rendu complet avec les captures et les erreurs rencontrées (PDF)](Compte_rendu_TP_Docker_Khawla_Janati_complet.pdf)**
+**[Consulter le compte rendu complet avec les captures et les erreurs rencontrées (PDF)](Compte_rendu_TP_Docker.pdf)**
 
 ## Résultats des trois niveaux
 
